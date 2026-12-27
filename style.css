@@ -1,4 +1,14 @@
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+    --cor-primaria: #050A12;
+    --cor-secundaria: #0C1830;
+    --cor-terciaria: #132A52;
+    --cor-quaternaria: #1F55A5;
+    --cor-quintenaria: #D9ECFF;
+
+}
+
 * {
     margin: 0;
     padding: 0;
@@ -6,9 +16,9 @@
 }
 
 body {
-    background: linear-gradient(130deg,rgba(110, 216, 255, 1) 1%, rgba(82, 154, 255, 1) 50%, rgba(0, 4, 255, 1) 100%);
+    background: var(--cor-primaria);
     font-family: 'Montserrat';
-    color: white;
+    color: var(--cor-quintenaria);
 }
 
  /* Parte do header */
@@ -16,7 +26,15 @@ body {
 header {
     padding: 10px;
     display: flex;
-    justify-content: flex-end;
+    justify-content: space-between;
+}
+
+.ancoras, a {
+    color: var(--cor-terciaria);
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+    margin: 0 15px;
 }
 
  /* Parte do Main*/
@@ -30,6 +48,18 @@ h1 {
     font-weight: 800;
 }
 
+#carvalho {
+    background: linear-gradient(90deg, #579aff, #005eff);
+    background-clip: text;
+    color: transparent;
+    text-shadow: none;
+}
+
+.cargo {
+    color: var(--cor-terciaria);
+    margin: 15px;
+}
+
 section {
     padding: 120px;
 }
@@ -38,14 +68,14 @@ section {
     border: none;
     padding: 15px;
     border-radius: 100px;
-    color: white;
-    background-color: rgb(1, 124, 255);
+    color: var(--cor-quintenaria);
+    background-color: var(--cor-quaternaria);
     text-decoration: none;
     font-size: 13px;
     font-weight: 600;
 }
 
 .botoes {
-    margin-top: 30px;
+    margin: 30px;
 }
 /*Parte do Footer*/

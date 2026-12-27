@@ -1,5 +1,4 @@
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
-
 * {
     margin: 0;
     padding: 0;
@@ -20,11 +19,6 @@ header {
     justify-content: flex-end;
 }
 
-a {
-    margin: 0px 10px;
-    
-}
-
  /* Parte do Main*/
 
 main {
@@ -33,7 +27,25 @@ main {
 
 h1 {
     font-size: 64px;
-    text-shadow: 1px 1px rgb(255, 219, 219);
+    font-weight: 800;
 }
 
+section {
+    padding: 120px;
+}
+
+.btn {
+    border: none;
+    padding: 15px;
+    border-radius: 100px;
+    color: white;
+    background-color: rgb(1, 124, 255);
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.botoes {
+    margin-top: 30px;
+}
 /*Parte do Footer*/

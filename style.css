@@ -108,6 +108,7 @@ section {
 }
 
 .btn {
+    display: inline-block;
     border: none;
     padding: 15px;
     border-radius: 100px;
@@ -118,10 +119,27 @@ section {
     font-size: 13px;
     font-weight: 400;
     min-width: 88px;
+    margin: 0 10px;
 }
 
 .botoes-redes-sociais {
     margin: 30px;
 }
 
+.sobre-mim-paragrafos {
+    max-width: 62ch;
+    line-height: 2;
+    text-align: left;
+    background-color: var(--cor-quaternaria);
+    padding: 20px;
+    border-radius: 7px;
+}
+
+#sobre-mim {
+    display: flex;
+}
+
+.sobre-mim-h2 {
+    margin-bottom: 30px;
+}
 /*Parte do Footer*/

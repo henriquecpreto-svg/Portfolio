@@ -31,18 +31,27 @@ header {
     min-height: 10vh;
 }
 
-.ancoras, a {
+a {
+    text-decoration: none;
+}
+
+.ancoras a {
     color: var(--cor-terciaria);
     text-decoration: none;
     font-size: 16px;
     font-weight: 600;
     margin: 0 15px;
+    transition: font-size 1s;
+}
+
+.ancoras a:hover {
+    font-size: 18px;
 }
 
  /* Parte do Main*/
 
 .introducao-main {
-    min-height: calc(100vh - 69px);
+    min-height: calc(100vh - 10vh);
 }
 
 main {
@@ -74,33 +83,28 @@ section {
     align-items: center;
 }
 
-.botoes-principais {
+.botao-contato-container {
     display: flex;
     flex-direction: row;
     margin: 15px 0px;
 }
 
-.botoes-principais a {
-    min-width: 192px;
-}
-
-.botao-contato, .botao-ver-trabalho {
+.botao-contato {
     color: white;
-    font-weight: 900;
+    font-weight: 700;
     margin: 0 10px;
     border: 1px solid rgb(255, 255, 255, 0.3);
     border-radius: 5px;
-    background: none;
-    padding: 20px;
-    cursor: pointer;
-}
-
-.botao-contato {
     background: linear-gradient(90deg, #3182fb, #6200ff);
+    padding: 15px 50px;
+    cursor: pointer;
+    transition: transform 1s, box-shadow 1.5s;
 }
 
-.botao-ver-trabalho {
-    background-color: rgb(255, 255, 255, 0.05)
+.botao-contato:hover {
+    box-shadow: 1px 1px 15px 2px #579aff;
+    transform: translateY(-5px);
+    
 }
 
 .btn {
@@ -113,13 +117,11 @@ section {
     text-decoration: none;
     font-size: 13px;
     font-weight: 400;
+    min-width: 88px;
 }
 
 .botoes-redes-sociais {
     margin: 30px;
 }
 
-.botoes-redes-sociais a {
-    min-width: 88px;
-}
 /*Parte do Footer*/

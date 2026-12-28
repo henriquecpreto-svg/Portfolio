@@ -27,6 +27,8 @@ header {
     padding: 10px;
     display: flex;
     justify-content: space-between;
+    align-items: center;
+    min-height: 10vh;
 }
 
 .ancoras, a {
@@ -38,6 +40,10 @@ header {
 }
 
  /* Parte do Main*/
+
+.introducao-main {
+    min-height: calc(100vh - 69px);
+}
 
 main {
     text-align: center;
@@ -61,7 +67,40 @@ h1 {
 }
 
 section {
-    padding: 120px;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.botoes-principais {
+    display: flex;
+    flex-direction: row;
+    margin: 15px 0px;
+}
+
+.botoes-principais a {
+    min-width: 192px;
+}
+
+.botao-contato, .botao-ver-trabalho {
+    color: white;
+    font-weight: 900;
+    margin: 0 10px;
+    border: 1px solid rgb(255, 255, 255, 0.3);
+    border-radius: 5px;
+    background: none;
+    padding: 20px;
+    cursor: pointer;
+}
+
+.botao-contato {
+    background: linear-gradient(90deg, #3182fb, #6200ff);
+}
+
+.botao-ver-trabalho {
+    background-color: rgb(255, 255, 255, 0.05)
 }
 
 .btn {
@@ -69,13 +108,18 @@ section {
     padding: 15px;
     border-radius: 100px;
     color: var(--cor-quintenaria);
-    background-color: var(--cor-quaternaria);
+    background-color: rgb(255, 255, 255, 0.05);
+    border: 1px solid rgb(255, 255, 255, 0.3);
     text-decoration: none;
     font-size: 13px;
-    font-weight: 600;
+    font-weight: 400;
 }
 
-.botoes {
+.botoes-redes-sociais {
     margin: 30px;
+}
+
+.botoes-redes-sociais a {
+    min-width: 88px;
 }
 /*Parte do Footer*/

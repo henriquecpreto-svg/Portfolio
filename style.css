@@ -21,7 +21,7 @@ body {
     color: var(--cor-quintenaria);
 }
 
- /* Parte do header */
+ /* ------------------------------------------------ Parte do header ------------------------------------------------*/
 
 header {
     padding: 10px;
@@ -48,10 +48,18 @@ a {
     color: white;
 }
 
- /* Parte do Main*/
+ /* ------------------------------------------------ Parte do Main ----------------------------------------------------------*/
+
+ section {
+    min-height: 100vh;
+ }
 
 .introducao-main {
     min-height: calc(100vh - 10vh);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
 }
 
 main {
@@ -73,14 +81,6 @@ h1 {
 .cargo {
     color: var(--cor-terciaria);
     margin: 15px;
-}
-
-section {
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
 }
 
 .botao-contato-container {
@@ -126,20 +126,90 @@ section {
     margin: 30px;
 }
 
+hr {
+    border-color: var(--cor-secundaria);
+}
+
+/*------------------------------------------------ Sobre Mim ------------------------------------------------*/
+
+#sobre-mim {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.sobre-mim-h2 {
+    margin-bottom: 40px;
+    font-size: 32px;
+}
+
 .sobre-mim-paragrafos {
+    font-size: 14px;
     max-width: 62ch;
     line-height: 2;
     text-align: left;
     background-color: var(--cor-quaternaria);
     padding: 20px;
     border-radius: 7px;
+    box-shadow: 0.5px 0.5px 15px #0066ff;
 }
 
-#sobre-mim {
+.imagem-henrique {
+    width: 300px;
+    border-radius: 7px;
+    width: 100%;
+    height: 70vh;
+    box-shadow: 0.5px 0.3px 15px #ffffff;
+}
+
+.container-paragrafos-imagem {
     display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 60px;
 }
 
-.sobre-mim-h2 {
-    margin-bottom: 30px;
+.sobre-mim-paragrafos a {
+    color: white;
+    font-weight: 800;
+    transition: color 0.3s;
 }
-/*Parte do Footer*/
+
+.sobre-mim-paragrafos a:hover {
+    color: rgb(230, 229, 229);
+}
+/*------------------------------------------------ Habilidades ------------------------------------------------*/
+#habilidades {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.container-habilidades {
+    display: grid;
+    grid-template-columns: 2fr 2fr 2fr;
+    gap: 60px;
+}
+
+.habilidades-frontend,.habilidades-backend,.habilidades-ferramentas {
+    padding: 40px 60px;
+    margin-top: 30px;
+    background-color: var(--cor-quaternaria);
+    box-shadow: 0.5px 0.5px 15px #0066ff;
+    border-radius: 7px;
+}
+
+#habilidades ul {
+    list-style-type: none;
+}
+
+#habilidades li {
+    margin: 10px 0;
+}
+
+
+#habilidades h3 {
+    margin: -10px 0 10px;
+}
+/*------------------------------------------------ Parte do Footer ------------------------------------------------*/

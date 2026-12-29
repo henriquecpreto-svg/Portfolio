@@ -221,6 +221,7 @@ hr {
     justify-content: center;
     align-items: center;
     flex-direction: column;
+    max-height: 100vh;
 }
 
 #projetos h2 {
@@ -228,43 +229,72 @@ hr {
 }
 
 .container-cartoes {
-    display: flex;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
     justify-content: center;
     gap: 30px;
 }
 
 .tempo-facil, .mission-trainer {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
     padding: 10vh;
-    min-height: 60vh;
-    max-width: 50vh;
+    min-height: 80vh;
+    max-width: 60vh;
     border-radius: 7px;
     flex: 1;
     box-shadow: 1px 1px 15px 0 rgb(0, 200, 255);
+    line-height: 1;
 }
 
 #projetos a {
+    display: flex;
     padding: 15px;
+    min-height: 51px;
     width: 100%;
     border: 1px solid rgb(255, 255, 255, 0.3);
     border-radius: 10px;
     min-width: 15px;
     color: white;
+    transition: box-shadow 0.3s, transform 0.3s;
+    align-items: center;
+    justify-content: center;
+}
+
+#projetos a:hover {
+    box-shadow: 1px 1px 7px 0px #000000;
+    transform: translateY(-5px);
 }
 
 .tempo-facil {
     display: flex;
     flex-direction: column;
-    background-image: linear-gradient(135deg, rgb(30, 144, 212) 0%, rgb(13, 111, 171) 50%, rgb(26, 38, 54) 100%);
+    background-image: url(src/tempo-facil-2.png);
+    background-color: var(--cor-quaternaria);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 50%;
+}
+
+.texto-tempo-facil {
+    position: relative;
+    bottom: 20vh;
 }
 
 .ancoras-tempo-facil {
+    position: relative;
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 50px;
-    margin-top: 20px;
+    top: 25vh;
 }
 
-#a-github {
+.tempo-facil img {
+    margin: 5vh 0;
+}
+
+.a-github {
     background-color: white;
     background-image: url(src/github.svg);
     background-position: center;
@@ -272,10 +302,11 @@ hr {
     background-repeat: no-repeat;
 }
 
-#a-tempo-facil {
-    background-image: url(src/tempo-facil-2.png);
+.a-site {
+    background-color: white;
+    background-image: url(src/chrome-logo-m100.svg);
     background-position: center;
-    background-size: 60%;
+    background-size: 30%;
     background-repeat: no-repeat;
 }
 
@@ -283,25 +314,34 @@ hr {
     font-size: 32px;
 }
 
+
 .mission-trainer {
     display: flex;
     flex-direction: column;
-    background-image: url('https://bjamt.vercel.app/assets/images/background-img.png');
+    background-image: url(src/mission-trainer.png), url('https://bjamt.vercel.app/assets/images/background-img.png');
     background-position: center;
-    background-size: cover;
+    background-size: 50%, cover;
     background-repeat: no-repeat;
 }
 
 .ancoras-mission-trainer {
+    position: relative;
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 50px;
-    margin-top: 20px;
+    top: 20vh;
+}
+
+.texto-mission-trainer {
+    position: relative;
+    bottom: 20vh;
 }
 
 .mission-trainer h3 {
     font-size: 32px;
 }
 
-
+.descricao-projeto {
+    margin: 20px 0;
+}
 /*------------------------------------------------ Parte do Footer ------------------------------------------------*/

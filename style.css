@@ -234,7 +234,9 @@ hr {
 }
 
 .tempo-facil, .mission-trainer {
-    padding: 30vh 10vh;
+    padding: 10vh;
+    min-height: 60vh;
+    max-width: 50vh;
     border-radius: 7px;
     flex: 1;
     box-shadow: 1px 1px 15px 0 rgb(0, 200, 255);
